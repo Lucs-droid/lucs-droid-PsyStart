@@ -1,147 +1,147 @@
 {
   "items": {
     "norma-atestare": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "d44dc3cea70247d1af6b1b59ac3618436de18c68caa785ed60e52e0e56f83eae",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "8eab56ad0d612ebb22cedfb50a6316f16faef699822bc251003f65439414f0e6",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "procedura-depunere-supervizare": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "c7cf1577c76c478161772a9cd5ed334983fb9ef6d6295b78a9e6c3666e703aff",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "9e7ccc637744996527d81780d1c4c5d8d7c8d4c8bb3aefe4f2c1c56e6517afa1",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "anexa-1b": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "f8c0e7f3cc66487f47d1a68c12701372d6db33cefd56e71c8526b472e212b292",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "03acb4f7f6b17e3b0aa4e348fe359bad741cbc252ff4b7ff78b3d9b14602d725",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "anexa-1c": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "b221629c145cf97b19bb8bc0fe4214efa4e1d2c29debe7761135e03e20f547bb",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "0bbbcdb71860203d4b67f6230c4bc63eec1bf2083cebf80e0986c04af2ff1b1f",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "anexa-1d": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "bc5903a41bb18ac5f0bb624c65d9c56ce9add4e9d8cbd134acf5b7a093b46215",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "4401943a60586ff1afefc2fc7bceb81fb0023102935e4718119202ff1c71b89f",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "anexa-1k": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "0d6f5375e78c3b742e5f4839c92d8ac1ca7223e64dc4a95a90bb442bf7d4ee30",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "969504cfc236b70ba82b838d7b81bea0be7e1014bf6d2985adc0ddfb085f028a",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "anexa-2a-clinica-autonom": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "2fe440a053d63cf5d9dec6d9df9facdd482640cba5f00c4c36a6e3caf586838d",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "35909991d2550401100bc046783e554277f2405fd07a4d6da5b67fa3850a4d45",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "anexa-3-schimbare-treapta": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "e593c9057073691d2e9facd332cc739a3d5014f164324c90ff667a795a2c7311",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "eadf280adce1e5736ff17c0c66fe8916a5cba3b0e74154c7df820ecfbe5d5cc0",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "procedura-registru-supervizori": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "7553f33b70d7342465324b5953c4bd5fc6dd62daa024f8fdd7ec1605d5165ecc",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "3546c88f6a84e41a4199dfd073790a43219ad482b5972d097d7b7ca39d18fdee",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "anexa-4-cabinet-individual": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "ed79ecd886a99db06d07a87d94de7a5d16aca5c9a055fe97af0a30a9970c8188",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "d18fe2b091462554bb75dbfb2a969b14bc19ec582e37bf9a8029b8ab80777445",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "anexa-6e-cabinete-asociate": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "c9a7694f15fbd9440f8fcfd094fa839ab302f594b761f79c92eac76ca73d9a81",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "2cf0a60c82a1cd65ee69e79b77f2563ec2d9f58775e96efedd5bbc538f8ae5c5",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "anexa-6c-scpp": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "8cf87c9771313666252f96f9696953f443491741d3dda5be73aeb9e70c346fd9",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "d9d5a4f10032d21ebacb47aed92d7e2893239425c04eb22f788ea353cb51a7a0",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "legea-213-2004": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "neverificat",
       "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     "cod-deontologic": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "816b20ea7184c7b393f04a8124edfc855083d76ec2ffa12ac7489dbd337b14cb",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "0de06fed4a8a28313bcc2d6a1fb6477937b21235db64362ba5a7f02de9d0d7b3",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "cod-procedura-disciplinara": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "b49263efbcce5f951bdd9219fa563ea2c75ee3d3a49d98638ad7ffbd0d771a11",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "2b387164b85701817b64b4f1252bc2e3d999cb221d1c58e025692e88675b2569",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "l58-2026": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
       "hash": "043c6b55780631d65949a7143fe3365f48a98d6b1dec2443bf56f4b1df244347",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
       "changed_at": "2026-12-16T05:58:12Z"
     },
     "taxe-profesionale": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "398695065c4400f9c02dead1aa989ae2e963b4a6f8b0142babc1ad4b733dcaab",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "db3798a102892bba246a0688e93f76f86694c2bf10aa46684746c2c5d27ded8d",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     },
     "taxe-plata": {
-      "checked_at": "2026-12-16T05:58:12Z",
+      "checked_at": "2026-12-17T11:47:25Z",
       "state": "modificat",
-      "hash": "bddf36e562880bcdfcdbbcf3aa30d1c7fc5546bf8a58af4a0f5fcef16c77b9a7",
-      "last_ok": "2026-12-16T05:58:12Z",
+      "hash": "db3798a102892bba246a0688e93f76f86694c2bf10aa46684746c2c5d27ded8d",
+      "last_ok": "2026-12-17T11:47:25Z",
       "error": null,
-      "changed_at": "2026-12-15T07:02:33Z"
+      "changed_at": "2026-12-17T11:47:25Z"
     }
   },
   "copsi_reachable": true,
-  "checked_at": "2026-12-16T05:58:12Z"
+  "checked_at": "2026-12-17T11:47:25Z"
 }
