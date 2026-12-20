@@ -2133,7 +2133,7 @@ Acțiunea
                                                                     
 
                                                                                 
- forma iniţiatorului
+ expunerea de motive la iniţiativa legislativă
 
                                                                     
 
@@ -2141,7 +2141,7 @@ Acțiunea
                                                                     
 
                                                                                 
- expunerea de motive la iniţiativa legislativă
+ forma iniţiatorului
 
                                                                     
 
@@ -3355,11 +3355,11 @@ CD
 
                             
  - adresa de înaintare a iniţiativei legislative pentru dezbatere
- - forma iniţiatorului
  - expunerea de motive la iniţiativa legislativă
+ - forma iniţiatorului
  - adresa pentru aviz la Consiliul legislativ, Guvern, Consiliul economic şi social,…
- - avizul Consiliului Economic şi Social
  - avizul Consiliului Legislativ
+ - avizul Consiliului Economic şi Social
  - opinia Consiliului Fiscal
  - adresa de retragere a iniţiatorului
  - adresa de retragere a iniţiatorului
